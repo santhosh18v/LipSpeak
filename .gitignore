@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Model checkpoints & large weights (see README for how to obtain them)
+*.pth
+*.pt
+*.pkl
+
+# MediaPipe face landmarker asset (auto-downloaded on first run)
+face_landmarker.task
+
+# Datasets / cached lip crops
+data/
+ldata/
+lip_cache/
+recordings/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/

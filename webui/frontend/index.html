@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LipSpeak</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <h1>LipSpeak</h1>
+
+    <div class="camera-wrap">
+      <video id="video" autoplay playsinline muted></video>
+      <canvas id="overlay"></canvas>
+      <div id="countdown" class="countdown hidden"></div>
+    </div>
+
+    <div class="controls">
+      <button id="recordBtn">Record</button>
+      <span id="statusText">Point your mouth at the camera, then press Record.</span>
+    </div>
+
+    <section id="resultPanel" class="result-panel hidden">
+      <h2>Which digit did you say?</h2>
+      <div id="choices" class="choices"></div>
+      <button id="retryBtn" class="secondary">Retry</button>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
